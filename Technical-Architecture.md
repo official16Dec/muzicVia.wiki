@@ -23,15 +23,11 @@ graph LR
 
 ## Implementation Steps
 
-Phase 1: Basic voice search with speech-to-text
-
-Phase 2: Add NLP for query understanding
-
-Phase 3: Implement basic recommendation using listening history
-
-Phase 4: Advanced ML models for personalized suggestions
-
-Phase 5: Real-time learning and adaptation
+   * Phase 1: Basic voice search with speech-to-text
+   * Phase 2: Add NLP for query understanding
+   * Phase 3: Implement basic recommendation using listening history
+   * Phase 4: Advanced ML models for personalized suggestions
+   * Phase 5: Real-time learning and adaptation
 
 ## Technology Stack Suggestions
 ### Mobile Development:
